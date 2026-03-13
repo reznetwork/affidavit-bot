@@ -1,0 +1,15 @@
+{
+  "name": "affidavit-chain",
+  "version": "1.0.0",
+  "description": "Anchor smart contract and Besu deployment",
+  "scripts": {
+    "build": "npx hardhat compile",
+    "deploy": "npx hardhat run scripts/deploy.js",
+    "test": "npx hardhat test"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ethers": "^3.0.0",
+    "ethers": "^6.9.0",
+    "hardhat": "^2.19.0"
+  }
+}

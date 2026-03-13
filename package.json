@@ -1,0 +1,14 @@
+{
+  "name": "affidavit",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "npm run build:chain && npm run build:api && npm run build:legal-bot && npm run build:frontend",
+    "build:chain": "cd chain && npm install && npm run build",
+    "build:api": "cd services/api && npm install",
+    "build:legal-bot": "cd services/legal-bot && npm install",
+    "build:frontend": "cd frontend && npm install && npm run build",
+    "docker:up": "docker compose up -d",
+    "docker:down": "docker compose down"
+  }
+}
